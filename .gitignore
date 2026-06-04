@@ -1,0 +1,51 @@
+# Qt 编译生成文件
+*.o
+*.obj
+*.user
+*.pro.user
+*.qmlc
+*.jsc
+Makefile*
+*build-*
+*.a
+*.lib
+*.exe
+*.dll
+*.dylib
+*.app
+*.su
+
+# Qt Creator
+*.autosave
+*.qml
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.autosave
+
+# STM32/MDK-ARM 编译生成
+*.axf
+*.htm
+*.lnp
+*.map
+*.launch
+*.dbgconf
+*.scfg
+*.dep
+*.bak
+*.uvguix.*
+*.ini
+
+# 临时文件
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# IDE 文件夹
+.vscode/
+.idea/
+*.code-workspace
